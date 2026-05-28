@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FERNASCI STORE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/a2d9d6a54b.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- TOPO -->
+
+    <div class="top-bar">
+
+        <div class="left-top">
+            Bem vindo, faça login ou cadastre-se
+        </div>
+
+        <div class="right-top">
+            <span>Meus pedidos</span>
+            <span>Minha conta</span>
+        </div>
+
+    </div>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <!-- PESQUISA -->
+
+        <div class="search-box">
+
+            <input type="text" placeholder="Digite aqui o que você procura">
+
+            <i class="fas fa-search"></i>
+
+        </div>
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <div class="logo-box">
+
+                <div class="logo-inner">
+                    FS
+                </div>
+
+            </div>
+
+            <p>FERNASCI STORE</p>
+
+        </div>
+
+        <!-- AÇÕES -->
+
+        <div class="actions">
+
+            <button class="support-btn">
+                CENTRAL DE ATENDIMENTO
+            </button>
+
+            <div class="cart" onclick="abrirCarrinho()">
+
+                <i class="fas fa-shopping-cart"></i>
+
+                <span id="cart-count">0</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MENU -->
+
+    <nav>
+
+        <a href="#">CALÇADOS</a>
+
+        <a href="#">PROMOÇÃO</a>
+
+        <a href="#">CAMISETAS</a>
+
+        <a href="#">TOPS</a>
+
+        <a href="#">ACESSÓRIOS</a>
+        
+        <a href="#">CONJUNTOSS</a>
+        
+        <a href="#">TODAS AS CATEGORIAS</a>
+
+    </nav>
+
+    <!-- BANNER -->
+
+    <section class="banner">
+
+        <div class="overlay"></div>
+
+        <div class="banner-content">
+
+            <h2>NOVA COLEÇÃO</h2>
+
+            <p>Streetwear premium da Fernasci Store</p>
+
+            <button>COMPRAR AGORA</button>
+
+        </div>
+
+    </section>
+
+    <!-- DESTAQUES -->
+
+    <section class="destaques">
+
+        <h2>DESTAQUES</h2>
+
+        <div class="products">
+
+            <!-- PRODUTO 1 -->
+
+            <div class="card">
+
+                <img src="./uploads/conjunto-baddie.webp" alt="Conjunto Baddie">
+
+                <div class="info">
+
+                    <h3>Conjunto Baddie</h3>
+
+                    <p>R$ 189,90</p>
+
+                    <button onclick="adicionarCarrinho('Conjunto Baddie',189.90)">
+                        Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 2 -->
+
+            <div class="card">
+
+                <img src="./uploads/hocks-puff.webp" alt="Tênis Hocks Puff Cascalho">
+
+                <div class="info">
+
+                    <h3>Tênis Hocks Puff Cascalho</h3>
+
+                    <p>R$ 329,90</p>
+
+                    <button onclick="adicionarCarrinho('Tênis Hocks Puff Cascalho',329.90)">
+                        Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 3 -->
+
+            <div class="card">
+
+                <img src="./uploads/calça.webp" alt="Calça Jeans Feminina Petite">
+
+                <div class="info">
+
+                    <h3>Calça Jeans Feminina Petite</h3>
+
+                    <p>R$ 159,90</p>
+
+                    <button onclick="adicionarCarrinho('Calça Jeans Feminina Petite',159.90)">
+                        Comprar
+                    </button>
+
+                  </div>
+
+            </div>
+
+
+                <!-- PRODUTO 4 -->
+
+            <div class="card">
+
+                <img src="./uploads/kit.webp" alt="4 peças/Conjunto vintage">
+
+                <div class="info">
+
+                    <h3>4 peças/Conjunto vintage feminino</h3>
+
+                    <p>R$ 31,91</p>
+
+                    <button onclick="adicionarCarrinho('4 peças/Conjunto vintage feminino',31.91)">
+                        Comprar
+                     </button>
+
+                       </div>
+
+                     </div>
+
+                <!-- PRODUTO 5 -->
+
+            <div class="card">
+
+                <img src="./uploads/conjunto.png" alt="Conjunto baddie">
+
+                <div class="info">
+
+                    <h3>Conjunto grunge punk vinho 2 peças moletom</h3>
+
+                    <p>R$ 144,70</p>
+
+                    <button onclick="adicionarCarrinho('Conjunto grunge punk vinho 2 peças moletom',144.70)">
+                        Comprar
+                    </button>
+                   </div>
+
+               </div>
+               
+                <!-- PRODUTO 7 -->
+
+            <div class="card">
+
+                <img src="./uploads/moletom.png" alt="Moletom baddie">
+
+                <div class="info">
+
+                    <h3>Moletom feminino gola alta americano</h3>
+
+                    <p>R$ 75,49</p>
+
+                    <button onclick="adicionarCarrinho('Moletom feminino gola alta americano',75.49)">
+                        Comprar
+                    </button>
+
+                </div>
+            </div>
+
+
+                <!-- PRODUTO 8 -->
+
+            <div class="card">
+
+                <img src="./uploads/ugg.png" alt="UGG">
+
+                <div class="info">
+
+                    <h3>Ugg feminino bege</h3>
+
+                    <p>R$110,71</p>
+
+                    <button onclick="adicionarCarrinho('Ugg feminino bege',110.71)">
+                        Comprar
+                     </button>
+
+                       </div>
+
+                     </div>
+
+  <!-- PRODUTO 9 -->
+
+            <div class="card">
+
+                <img src="./uploads/camiseta baddie.png" alt="UGG">
+
+                <div class="info">
+
+                    <h3>Camiseta baddie branca</h3>
+
+                    <p>R$70,99</p>
+
+                    <button onclick="adicionarCarrinho('Camiseta baddie branca',70.99)">
+                        Comprar
+                     </button>
+
+                       </div>
+
+                     </div>
+
+
+<!-- PRODUTO 10 -->
+
+            <div class="card">
+
+                <img src="./uploads/piercing.png" alt="Piercing">
+
+                <div class="info">
+
+                    <h3>Piercing delicado de nariz flor dourado</h3>
+
+                    <p>R$13,29</p>
+
+                    <button onclick="adicionarCarrinho('Piercing delicado de nariz flor dourado',13.29)">
+                        Comprar
+                     </button>
+
+                       </div>
+
+                     </div>
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+    </section>
+
+    <!-- CARRINHO -->
+
+    <div class="cart-modal" id="cartModal">
+
+        <div class="cart-content">
+
+            <h2>Seu Carrinho</h2>
+
+            <ul id="cart-items"></ul>
+
+            <h3 id="total">Total: R$ 0,00</h3>
+
+            <div class="payment">
+
+                <h4>Forma de pagamento</h4>
+
+                <select id="paymentMethod">
+
+                    <option>PIX</option>
+
+                    <option>Cartão de Crédito</option>
+
+                    <option>Cartão de Débito</option>
+
+                </select>
+
+                <button class="finish-btn" onclick="finalizarCompra()">
+                    FINALIZAR COMPRA
+                </button>
+
+            </div>
+
+            <button class="close-btn" onclick="fecharCarrinho()">
+                FECHAR
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
